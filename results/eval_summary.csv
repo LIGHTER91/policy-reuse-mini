@@ -1,0 +1,5 @@
+model_path,target_velocity,mean_return,std_return,mean_episode_length,mean_tracking_error,label
+results/source/source_model.zip,0.8,282.1322053509042,22.38727549998085,61.8,0.38660111911511763,source_on_source
+results/source/source_model.zip,1.2,253.62348510846678,22.617656727849045,61.8,0.6179984867951569,source_on_target
+results/transfer_scratch/scratch_model.zip,1.2,176.08100276923508,10.30770571782881,48.2,0.753811888375201,scratch_on_target
+results/transfer_finetune/finetune_model.zip,1.2,333.59808103591865,45.694974293205505,83.2,0.6295663190975842,finetune_on_target

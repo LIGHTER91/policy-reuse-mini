@@ -1,0 +1,6 @@
+{
+  "env_id": "Humanoid-v5",
+  "seed": 42,
+  "target_velocity": 0.8,
+  "total_timesteps": 300000
+}
