@@ -1,0 +1,7 @@
+stable-baselines3[extra]
+gymnasium
+mujoco
+numpy
+pandas
+matplotlib
+imageio
